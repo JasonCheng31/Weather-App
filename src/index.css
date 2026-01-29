@@ -1,0 +1,32 @@
+.container{
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    
+}
+.container h3{
+    text-align: center;
+}
+.choice{
+    display: flex;
+    gap: 10px;
+    
+}
+
+.choice button{
+    width: 200px;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.container-choice{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    
+}

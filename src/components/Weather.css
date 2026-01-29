@@ -1,0 +1,73 @@
+.weather{
+    place-self: center;
+    margin-top: 100px;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: rgba(10, 70, 233, 0.774);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-bar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.search-bar input{
+    padding: 10px;
+    border-radius: 18px;
+}
+.search-bar img{
+    padding: 8px;
+    background-color: white;
+    border-radius: 500px;
+    cursor: pointer;
+}
+.search-bar img:hover{
+    background-color: rgba(255, 255, 255, 0.63);
+}
+.temp h1{
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 50px;
+    color: white;
+}
+.cityName h1{
+    margin-top: 0;
+    font-size: 45px;
+    color: white;
+}
+.HumidityWind{
+    width: 100%;
+    display: flex;
+    gap: 70px;
+}
+.humidity{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.humidity img{
+    width: 30px;
+    height: 30px;
+}
+
+.humidityData p, .windData p{
+    margin: 2px;
+    font-size: 20px;
+    color: white;
+}
+.humidityData span, .windData span{
+    color: white;
+}
+.wind{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.wind img{
+    width: 30px;
+    height: 30px;
+}
